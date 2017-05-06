@@ -1,5 +1,3 @@
-# Blocks
-
 ### Ores
 * Silver Ore
 * Corundum Ore
