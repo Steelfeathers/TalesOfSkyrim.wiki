@@ -14,5 +14,5 @@
 * Metal Coffin
 
 ### Traps
-* Wooden Spikes
+* [Wooden Spikes](https://github.com/Steelfeathers/TalesOfSkyrim/wiki/Spike-Block)
 * Flame Trap Block
