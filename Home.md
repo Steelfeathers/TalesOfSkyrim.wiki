@@ -4,7 +4,7 @@ Welcome to the Tales of Skyrim wiki! Here you can find information on all mod fe
 
 **World Gen**
 
-[Blocks](https://github.com/Steelfeathers/TalesOfSkyrim/wiki/Blocks)
+[**Blocks**](https://github.com/Steelfeathers/TalesOfSkyrim/wiki/Blocks)
 
 **Items**
 
