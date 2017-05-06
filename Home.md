@@ -4,8 +4,7 @@ Welcome to the Tales of Skyrim wiki! Here you can find information on all mod fe
 
 **World Gen**
 
-**Blocks**
-* [Spike Block](https://github.com/Steelfeathers/TalesOfSkyrim/wiki/Spike-Block)
+[Blocks](https://github.com/Steelfeathers/TalesOfSkyrim/wiki/Blocks)
 
 **Items**
 
